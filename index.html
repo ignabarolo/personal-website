@@ -5,24 +5,39 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Full-Stack Developer specializing in .NET, Angular, and scalable backend solutions. Based in Mendoza, Argentina.">
     <title>Ignacio Barolo | Full-Stack Developer (.NET/Angular)</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;460;500;540;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
     <header class="navbar">
-        <div class="container navbar-content">
-            <a href="#" class="logo">&lt;Ignacio Barolo /&gt;</a>
+        <div class="navbar-content">
+            <a href="#hero" class="logo">&lt;IB /&gt;</a>
             <nav>
                 <ul class="nav-links">
                     <li><a href="#hero">Home</a></li>
+                    <li><a href="#about">About</a></li>
                     <li><a href="#projects">Projects</a></li>
                     <li><a href="#skills">Skills</a></li>
                 </ul>
             </nav>
-            <button class="mobile-menu-btn" aria-label="Toggle menu" aria-expanded="false">
-                <span class="hamburger-line"></span>
-                <span class="hamburger-line"></span>
-                <span class="hamburger-line"></span>
-            </button>
+            <div class="nav-actions">
+                <button class="theme-toggle" aria-label="Toggle theme" id="themeToggle">
+                    <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+                    </svg>
+                    <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="5"/>
+                        <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/>
+                    </svg>
+                </button>
+                <button class="mobile-menu-btn" aria-label="Toggle menu" aria-expanded="false">
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                </button>
+            </div>
         </div>
     </header>
 
@@ -30,17 +45,17 @@
         <section id="hero" class="hero">
             <div class="container">
                 <div class="hero-content">
-                    <p class="hero-greeting">Hello, I'm</p>
+                    <p class="hero-eyebrow">Full-Stack Developer</p>
                     <h1 class="hero-name">Ignacio Barolo</h1>
-                    <h2 class="hero-title">Full-Stack Developer (.NET/Angular)</h2>
+                    <h2 class="hero-title">.NET / Angular SSr.</h2>
                     <p class="hero-description">
-                        3+ years building scalable .NET/Angular architectures with Clean Architecture principles.
+                        Building scalable architectures with Clean Architecture principles.
                         Focused on robust RESTful APIs, data integrity optimization, and process automation.
                         From Mendoza, Argentina.
                     </p>
                     <div class="hero-cta">
-                        <a href="#projects" class="btn btn-primary">View My Work</a>
-                        <a href="#skills" class="btn btn-secondary">My Skills</a>
+                        <a href="#projects" class="btn btn-on-dark-pill">View My Work</a>
+                        <a href="#skills" class="btn btn-secondary-outline">My Skills</a>
                     </div>
                 </div>
                 <div class="hero-visual">
@@ -66,16 +81,111 @@
             </div>
         </section>
 
+        <section id="about" class="about">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-header">
+                        <p class="section-eyebrow">Get to know me</p>
+                        <h2 class="section-title">About Me</h2>
+                        <div class="about-contact">
+                            <a href="https://www.linkedin.com/in/ignacio-barolo/" target="_blank" rel="noopener" class="contact-item">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                                </svg>
+                                linkedin.com/in/ignaciobarolo
+                            </a>
+                            <a href="https://github.com/ignabarolo" target="_blank" rel="noopener" class="contact-item">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                                </svg>
+                                github.com/in/ignaciobarolo
+                            </a>
+                            <a href="mailto:baroloignacio@gmail.com" class="contact-item">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <rect x="2" y="4" width="20" height="16" rx="2"/>
+                                    <path d="M2 7l10 7 10-7"/>
+                                </svg>
+                                baroloignacio@gmail.com
+                            </a>
+                        </div>
+                    </div>
+                    <div class="about-content">
+                        <div class="experience-card">
+                            <div class="experience-header">
+                                <div class="experience-info">
+                                    <h3 class="experience-role">Full-Stack Developer (.NET and Angular)</h3>
+                                    <p class="experience-company">Global Assist Group</p>
+                                </div>
+                                <span class="experience-location">Mendoza, Argentina</span>
+                            </div>
+                            <p class="experience-period">June 2023 - April 2026</p>
+                            <ul class="experience-list">
+                                <li>
+                                    <strong>System Optimization:</strong> Engineered critical enhancements for the insurance sales and management system, significantly increasing operational precision and transaction speed for end-users.
+                                </li>
+                                <li>
+                                    <strong>API Development:</strong> Designed and standardized robust RESTful APIs (.NET) to streamline the integration of complex user interfaces and third-party services.
+                                </li>
+                                <li>
+                                    <strong>Data Integrity:</strong> Optimized bidirectional synchronization between PostgreSQL and MySQL databases, eliminating data discrepancies and ensuring real-time consistency.
+                                </li>
+                                <li>
+                                    <strong>Process Automation:</strong> Implemented a Serverless API (.NET) to execute scheduled business logic (cron tasks), reducing manual oversight and automating recurring operations.
+                                </li>
+                                <li>
+                                    <strong>Data Visualization:</strong> Developed interactive dashboards and reporting tools with Angular, converting raw data into actionable insights for managerial decision-making.
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="education-card">
+                            <h3 class="education-title">Education</h3>
+                            <div class="education-list">
+                                <div class="education-item">
+                                    <div class="education-info">
+                                        <h4 class="education-degree">Higher Technician Degree in Programming</h4>
+                                        <p class="education-school">UTN - Universidad Tecnológica Nacional</p>
+                                    </div>
+                                    <span class="education-period">Aug 2021 - Sep 2025</span>
+                                </div>
+                                <div class="education-item">
+                                    <div class="education-info">
+                                        <h4 class="education-degree">Full Stack Web Programming Course</h4>
+                                        <p class="education-school">Egg Educación</p>
+                                    </div>
+                                    <span class="education-period">Jun 2021 - Nov 2021</span>
+                                </div>
+                                <div class="education-item">
+                                    <div class="education-info">
+                                        <h4 class="education-degree">Higher Technician Degree in Business Administration and Management</h4>
+                                        <p class="education-school">ITU - Instituto Tecnológico Universitario</p>
+                                    </div>
+                                    <span class="education-period">Mar 2017 - Jun 2019</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="languages-card">
+                            <h3 class="languages-title">Languages</h3>
+                            <div class="languages-list">
+                                <span class="language-item">Spanish (Native)</span>
+                                <span class="language-item">English (B1)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
         <section id="projects" class="projects">
             <div class="container">
-                <h2 class="section-title">Featured Projects</h2>
-                <p class="section-subtitle">Clean, scalable solutions built with modern best practices</p>
+                <p class="section-eyebrow">Featured Work</p>
+                <h2 class="section-title">Recent Projects</h2>
+                <p class="section-subtitle">Clean and scalable solutions built with modern best practices</p>
 
                 <div class="projects-grid">
                     <article class="project-card">
                         <div class="project-header">
                             <div class="project-icon">
-                                <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
                                     <rect x="2" y="3" width="20" height="14" rx="2"/>
                                     <path d="M8 21h8M12 17v4"/>
                                     <path d="M7 7h2M7 10h4"/>
@@ -84,11 +194,10 @@
                             <h3 class="project-name">Lumiere</h3>
                         </div>
                         <p class="project-description">
-                            A cinema reservation REST API following Clean Architecture. 
-                            CQRS pattern via MediatR with separate commands/queries, FluentValidation 
-                            pipeline, and Mapster for DTO mapping. Features soft delete, audit fields, 
-                            and PostgreSQL with snake_case naming via EF Core. Includes architecture 
-                            tests validating layer dependencies.
+                            A cinema reservation REST API following Clean Architecture.
+                            CQRS pattern via MediatR with separate commands/queries, FluentValidation
+                            pipeline, and Mapster for DTO mapping. Features soft delete, audit fields,
+                            and PostgreSQL with snake_case naming via EF Core.
                         </p>
                         <div class="project-stack">
                             <span class="stack-item">C#</span>
@@ -97,11 +206,10 @@
                             <span class="stack-item">CQRS</span>
                             <span class="stack-item">PostgreSQL</span>
                             <span class="stack-item">EF Core</span>
-                            <span class="stack-item">FluentValidation</span>
                         </div>
                         <div class="project-links">
                             <a href="https://github.com/ignabarolo/lumiere-backend" target="_blank" class="project-link" aria-label="View Lumiere on GitHub">
-                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
                                     <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
                                 </svg>
                                 <span>View Code</span>
@@ -112,7 +220,7 @@
                     <article class="project-card">
                         <div class="project-header">
                             <div class="project-icon">
-                                <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
                                     <rect x="3" y="11" width="18" height="11" rx="2"/>
                                     <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
                                     <circle cx="12" cy="16" r="1"/>
@@ -121,10 +229,9 @@
                             <h3 class="project-name">UsersAuth</h3>
                         </div>
                         <p class="project-description">
-                            A secure identity service built with .NET 9, ASP.NET Core Identity, and Razor Pages. 
-                            Custom User/Role models extending IdentityUser, role-based access control with AdminPolicy, 
-                            email confirmation and password reset via SMTP, auto-seeding on startup. Handles 5 failed 
-                            login attempts with 5-minute lockout.
+                            A secure identity service built with .NET 9, ASP.NET Core Identity, and Razor Pages.
+                            Custom User/Role models extending IdentityUser, role-based access control with AdminPolicy,
+                            email confirmation and password reset via SMTP, auto-seeding on startup.
                         </p>
                         <div class="project-stack">
                             <span class="stack-item">.NET 9</span>
@@ -136,7 +243,7 @@
                         </div>
                         <div class="project-links">
                             <a href="https://github.com/ignabarolo/UsersAuth" target="_blank" class="project-link" aria-label="View UsersAuth on GitHub">
-                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
                                     <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
                                 </svg>
                                 <span>View Code</span>
@@ -149,7 +256,8 @@
 
         <section id="skills" class="skills">
             <div class="container">
-                <h2 class="section-title">Technical Expertise</h2>
+                <p class="section-eyebrow">Technical Expertise</p>
+                <h2 class="section-title">Skills & Technologies</h2>
                 <p class="section-subtitle">Technologies and patterns I work with daily</p>
 
                 <div class="skills-grid">
@@ -157,27 +265,23 @@
                         <h3 class="skill-category-title">Backend</h3>
                         <ul class="skill-list">
                             <li class="skill-item">
-                                <span class="skill-icon">C#</span>
-                                <span class="skill-name">C# / .NET 8+</span>
+                                <span class="skill-icon"><img src="img/csharp-svgrepo-com.svg" alt="C#" loading="lazy" /></span>
+                                <span class="skill-name">C#</span>
                             </li>
                             <li class="skill-item">
-                                <span class="skill-icon">AS</span>
-                                <span class="skill-name">ASP.NET Core</span>
+                                <span class="skill-icon"><img src="img/Microsoft_.NET_logo.svg.png" alt="ASP.NET Core" loading="lazy" /></span>
+                                <span class="skill-name">.NET 8+</span>
                             </li>
                             <li class="skill-item">
-                                <span class="skill-icon">EF</span>
+                                <span class="skill-icon"><img src="img/entityframeworkcore.svg" alt="Entity Framework" loading="lazy" /></span>
                                 <span class="skill-name">Entity Framework</span>
                             </li>
                             <li class="skill-item">
-                                <span class="skill-icon">LN</span>
-                                <span class="skill-name">LINQ</span>
-                            </li>
-                            <li class="skill-item">
-                                <span class="skill-icon">J</span>
+                                <span class="skill-icon"><img src="img/java-4-logo-svgrepo-com.svg" alt="Java" loading="lazy" /></span>
                                 <span class="skill-name">Java</span>
                             </li>
                             <li class="skill-item">
-                                <span class="skill-icon">SB</span>
+                                <span class="skill-icon"><img src="img/icons8-spring-boot-48.png" alt="Spring Boot" loading="lazy" /></span>
                                 <span class="skill-name">Spring Boot</span>
                             </li>
                         </ul>
@@ -187,19 +291,22 @@
                         <h3 class="skill-category-title">Frontend</h3>
                         <ul class="skill-list">
                             <li class="skill-item">
-                                <span class="skill-icon">NG</span>
+                                <span class="skill-icon"><img src="img/angular-icon-svgrepo-com.svg" alt="Angular" loading="lazy" /></span>
                                 <span class="skill-name">Angular</span>
                             </li>
                             <li class="skill-item">
-                                <span class="skill-icon">RP</span>
-                                <span class="skill-name">Razor Pages</span>
+                                <span class="skill-icon">
+                                    <!-- <span class="skill-icon-text">@Razor</span> -->
+                                    <img src="img/Blazor.png" alt="Blazor" loading="lazy" />
+                                </span>
+                                <span class="skill-name">Blazor / Razor Pages </span>
                             </li>
                             <li class="skill-item">
-                                <span class="skill-icon">TS</span>
+                                <span class="skill-icon"><img src="img/typescript-official-svgrepo-com.svg" alt="TypeScript" loading="lazy" /></span>
                                 <span class="skill-name">TypeScript</span>
                             </li>
                             <li class="skill-item">
-                                <span class="skill-icon">KD</span>
+                                <span class="skill-icon"><img src="img/fighter-japan-kendo-svgrepo-com.svg" alt="Kendo UI" loading="lazy" /></span>
                                 <span class="skill-name">Kendo UI</span>
                             </li>
                         </ul>
@@ -209,23 +316,32 @@
                         <h3 class="skill-category-title">Database & DevOps</h3>
                         <ul class="skill-list">
                             <li class="skill-item">
-                                <span class="skill-icon">PG</span>
+                                <span class="skill-icon"><img src="img/postgresql-svgrepo-com.svg" alt="PostgreSQL" loading="lazy" /></span>
                                 <span class="skill-name">PostgreSQL</span>
                             </li>
                             <li class="skill-item">
-                                <span class="skill-icon">MY</span>
+                                <span class="skill-icon"><img src="img/mysql-logo.jpg" alt="MySQL" loading="lazy" /></span>
                                 <span class="skill-name">MySQL</span>
                             </li>
                             <li class="skill-item">
-                                <span class="skill-icon">DC</span>
+                                <span class="skill-icon"><img src="img/docker-svgrepo-com.svg" alt="Docker" loading="lazy" /></span>
                                 <span class="skill-name">Docker</span>
                             </li>
                             <li class="skill-item">
-                                <span class="skill-icon">MS</span>
+                                <span class="skill-icon"><img src="img/microservicios.png" alt="Microservices" loading="lazy" /></span>
                                 <span class="skill-name">Microservices</span>
                             </li>
                         </ul>
                     </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-band">
+            <div class="container">
+                <div class="cta-band-content">
+                    <h2 class="cta-band-title">Let's work together on your next project</h2>
+                    <a href="mailto:baroloignacio@gmail.com" class="btn btn-on-teal">Get in Touch</a>
                 </div>
             </div>
         </section>
@@ -237,17 +353,17 @@
                 <p class="footer-text">Full-Stack Developer | .NET / Angular | Mendoza, Argentina</p>
                 <div class="footer-links">
                     <a href="https://github.com/ignabarolo" class="footer-link" aria-label="GitHub Profile" target="_blank" rel="noopener">
-                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
                             <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
                         </svg>
                     </a>
                     <a href="https://www.linkedin.com/in/ignacio-barolo/" class="footer-link" aria-label="LinkedIn Profile" target="_blank" rel="noopener">
-                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
                             <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
                         </svg>
                     </a>
                     <a href="mailto:baroloignacio@gmail.com" class="footer-link" aria-label="Email">
-                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                             <rect x="2" y="4" width="20" height="16" rx="2"/>
                             <path d="M2 7l10 7 10-7"/>
                         </svg>

@@ -3,6 +3,17 @@ document.addEventListener('DOMContentLoaded', function() {
     const navLinks = document.querySelector('.nav-links');
     const navbar = document.querySelector('.navbar');
     const navItems = document.querySelectorAll('.nav-links a');
+    const themeToggle = document.getElementById('themeToggle');
+
+const savedTheme = localStorage.getItem('theme') || 'light';
+document.documentElement.setAttribute('data-theme', savedTheme);
+
+themeToggle.addEventListener('click', function() {
+    const currentTheme = document.documentElement.getAttribute('data-theme');
+    const newTheme = currentTheme === 'light' ? 'dark' : 'light';
+    document.documentElement.setAttribute('data-theme', newTheme);
+    localStorage.setItem('theme', newTheme);
+});
 
     mobileMenuBtn.addEventListener('click', function() {
         navLinks.classList.toggle('active');
